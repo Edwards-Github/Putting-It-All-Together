@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+.calculator {
+  width: 320px;
+  display: grid;
+  column-gap: 0px;
+  grid-template-areas: 
+  "result result result result"
+    "clear clear backspace divide"
+    "seven eight nine mult"
+    "four five six minus"
+    "one two three addition"
+    "zero zero zero equals";
+}
+
+.result {
+  color: white;
+  background-color: black;
+  text-align: right;
+  padding: 15px 5px;
+  font-size: 40px;
+  grid-area: result;
+}
+
+.clear {
+  background-color: #d8d9db;
+  font-size: 40px;
+  border: 1px solid;
+  border-left: 0px;
+  cursor: pointer;
+  grid-area: clear;
+  width: auto;
+}
+
+.clear:hover {
+  background-color: #ebebeb;
+}
+
+.clear:active {
+  background-color: #bbbcbe;
+}
+
+.normal-button {
+  background-color: #d8d9db;
+  font-size: 40px;
+  border: 1px solid black;
+  cursor: pointer;
+  width: auto;
+  padding: 20px;
+}
+
+.normal-button:hover {
+  background-color: #ebebeb;
+}
+
+.normal-button:active {
+  background-color: #bbbcbe;
+}
+
+.operation {
+  color: white;
+  background-color: #df974c;
+  border-right: none;
+  font-size: 40px;
+  border: 1px solid black;
+  border-right: none;
+  cursor: pointer;
+  width: auto;
+  padding: 20px;
+}
+
+.operation:hover {
+  background-color: #dfb07e;
+}
+
+.operation:active {
+  background-color: #dd8d37;
+}
+
+.zero {
+  grid-area: zero;
+  border-left: none;
+  border-bottom: none;
+}
+
+.backspace {
+  grid-area: backspace;
+}
+
+.divide {
+  grid-area: divide;
+}
+
+.multiply {
+  grid-area: mult;
+}
+
+.subtract {
+  grid-area: minus;
+}
+
+.addition {
+  grid-area: addition;
+}
+
+.equals {
+  color: white;
+  background-color: #df974c;
+  border-right: none;
+  font-size: 40px;
+  border: 1px solid black;
+  border-right: none;
+  cursor: pointer;
+  width: auto;
+  padding: 20px;
+  grid-area: equals;
+  border-bottom: none;
+}
+
+.seven {
+  grid-area: seven;
+  border-left: none;
+}
+
+.eight {
+  grid-area: eight;
+}
+
+.nine {
+  grid-area: nine;
+}
+
+.four {
+  grid-area: four;
+  border-left: none;
+}
+
+.five {
+  grid-area: five;
+}
+
+.six {
+  grid-area: six;
+}
+
+.one {
+  grid-area: one;
+  border-left: none;
+}
+
+.two {
+  grid-area: two;
+}
+
+.three {
+  grid-area: three;
+}
